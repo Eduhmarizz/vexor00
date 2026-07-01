@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vexor | Automatize sua operação</title>
+    <meta name="description" content="A Vexor cria sistemas e automações para empresas que querem vender, atender e operar com menos trabalho manual." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="logo" href="#inicio" aria-label="Vexor"><img src="assets/vexor-logo.jpeg" alt="Logo Vexor" /><strong>VEXOR</strong></a>
+      <nav>
+        <a href="#diagnostico">Diagnóstico</a>
+        <a href="#clientes">Para quem é</a>
+        <a href="#entrega">O que fazemos</a>
+      </nav>
+      <a class="top-cta" href="#formulario">Contrate</a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <img class="hero-logo" src="assets/vexor-logo.jpeg" alt="Logo Vexor" /><div class="hero-inner">
+          <p class="eyebrow">Sistemas e automações para empresas</p>
+          <h1>Automatize sua operação e pare de perder dinheiro no processo.</h1>
+          <p class="subtitle">
+            Seja atendido pela Vexor e descubra quais tarefas, planilhas e gargalos podem virar
+            sistemas simples para sua empresa vender mais, atender melhor e trabalhar com controle.
+          </p>
+          <a class="main-cta" href="#formulario">Agende já uma reunião</a>
+        </div>
+        <div class="video-box" aria-label="Apresentação da Vexor">
+          <img src="assets/vexor-logo.jpeg" alt="Símbolo Vexor" />
+          <div class="play">▶</div>
+          <p>Assista à apresentação</p>
+        </div>
+      </section>
+
+      <section class="lead-section" id="diagnostico">
+        <div class="lead-copy">
+          <h2>Cadastre-se e receba o contato do nosso time!</h2>
+          <div class="steps">
+            <article>
+              <span>Passo 1</span>
+              <h3>Complete o formulário</h3>
+              <p>Envie suas informações para entendermos o momento da sua empresa.</p>
+            </article>
+            <article>
+              <span>Passo 2</span>
+              <h3>Receba uma análise personalizada</h3>
+              <p>Nosso time entra em contato para mostrar o que pode ser automatizado primeiro.</p>
+            </article>
+          </div>
+        </div>
+
+        <form class="form-card" id="formulario">
+          <label>Nome<input name="name" autocomplete="name" placeholder="Nome" required /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" placeholder="Email" required /></label>
+          <label>Telefone<input name="phone" inputmode="tel" placeholder="Telefone" required /></label>
+          <label>Nome da Empresa<input name="company" placeholder="Nome da Empresa" /></label>
+          <label>Faturamento mensal
+            <select name="revenue" required>
+              <option>Selecionar faturamento</option>
+              <option>Ainda vou começar</option>
+              <option>Até R$ 30 mil</option>
+              <option>R$ 30 mil até R$ 50 mil</option>
+              <option>R$ 50 mil até R$ 100 mil</option>
+              <option>R$ 100 mil até R$ 250 mil</option>
+              <option>R$ 250 mil até R$ 500 mil</option>
+              <option>R$ 500 mil até R$ 1 milhão</option>
+              <option>Mais de R$ 1 milhão</option>
+            </select>
+          </label>
+          <label>Qual seu maior gargalo hoje?
+            <select name="segment">
+              <option>Selecionar</option>
+              <option>Processos manuais</option>
+              <option>Planilhas espalhadas</option>
+              <option>Atendimento lento</option>
+              <option>Sistemas que não conversam</option>
+              <option>Falta de indicadores</option>
+            </select>
+          </label>
+          <label>Você investiria para automatizar sua operação?
+            <select name="investment">
+              <option>Selecionar</option>
+              <option>Sim</option>
+              <option>Ainda preciso entender</option>
+              <option>Não agora</option>
+            </select>
+          </label>
+          <button type="submit">Receber mais informações</button>
+        </form>
+      </section>
+
+      <section class="logos" id="clientes">
+        <p>Para empresas que precisam sair do improviso</p>
+        <div>
+          <span>Vendas</span><span>Serviços</span><span>Indústria</span><span>Operações</span><span>Atendimento</span><span>Financeiro</span>
+        </div>
+      </section>
+
+      <section class="dark-callout" id="entrega">
+        <p class="eyebrow">O que faremos?</p>
+        <h2>Entenda como podemos agregar à sua empresa!</h2>
+        <ul>
+          <li>Automatizar tarefas repetitivas</li>
+          <li>Conectar ferramentas e sistemas</li>
+          <li>Organizar dados e indicadores</li>
+          <li>Reduzir retrabalho do time</li>
+          <li>Criar sistemas internos sob medida</li>
+          <li>Acelerar decisões com informação confiável</li>
+        </ul>
+        <a class="main-cta" href="#formulario">Agende já uma reunião</a>
+      </section>
+    </main>
+
+    <footer>
+      <span class="footer-brand"><img src="assets/vexor-logo.jpeg" alt="Logo Vexor" /><strong>2026 © Vexor.</strong></span>
+      <span>Automação, sistemas e operação.</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
